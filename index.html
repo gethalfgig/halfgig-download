@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halfgig: see what fills your disk</title>
+<meta name="description" content="A disk cleanup app for Windows and Linux. Nothing is uploaded, and nothing is removed until you confirm.">
+<link rel="icon" href="img/icon.png">
+<style>
+body { margin: 0; background: #161616; color: #ededed; font: 17px/1.6 system-ui, sans-serif; }
+main { max-width: 620px; margin: 0 auto; padding: 56px 20px; }
+h1 { margin: 12px 0 0; font-size: 38px; line-height: 1.2; }
+h2 { margin: 40px 0 4px; font-size: 19px; }
+p { margin: 8px 0; }
+ul { margin: 8px 0; padding-left: 20px; }
+a { color: #fff; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 10px; }
+.buttons a { flex: 1 1 230px; padding: 13px 18px; border-radius: 6px; background: #ededed; color: #161616; font-weight: 700; text-decoration: none; }
+.buttons a:hover { background: #fff; }
+.buttons a:focus-visible { outline: 3px solid #8a8a8a; outline-offset: 3px; }
+.buttons span { display: block; font-size: 14px; font-weight: 400; color: #444; }
+.small { font-size: 15px; color: #b5b5b5; }
+code { background: #2a2a2a; padding: 2px 5px; border-radius: 3px; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<img src="img/icon.png" alt="" width="72" height="72">
+<h1>Halfgig</h1>
+<p>See what is filling your disk, and free up space. Everything runs on your computer, and nothing you scan or ask is uploaded.</p>
+
+<div class="buttons">
+<a href="https://github.com/whysush/halfgig-download/releases/latest/download/Halfgig-windows-x64.zip">Download for Windows<span>64-bit, .zip, 546 MB</span></a>
+<a href="https://github.com/whysush/halfgig-download/releases/latest/download/Halfgig-linux-x86_64.tar.gz">Download for Linux<span>64-bit, .tar.gz, 546 MB</span></a>
+</div>
+<p class="small">This is an early version, and it hasn't been tried on a Windows PC yet. The download is large because the on-device model is included.</p>
+
+<h2>What it does</h2>
+<ul>
+<li>Shows what takes up space and what is safe to remove.</li>
+<li>Suggests more to look at, such as exact copies and old installers, with a reason for each.</li>
+<li>Lets you browse your files, see what a folder is about, and delete by clicking or typing.</li>
+<li>Removes nothing until you confirm. Your own files are kept as a copy for 7 days, so you can undo.</li>
+</ul>
+
+<h2>Install on Windows</h2>
+<p>Unzip it anywhere and open <code>Halfgig.exe</code>. Keep the <code>runtime</code> and <code>models</code> folders next to it. The app isn't signed, so Windows may warn about an unknown publisher.</p>
+
+<h2>Install on Linux</h2>
+<p>Unpack it and run <code>./install.sh</code> in the folder. It needs no password and adds Halfgig to your apps. <code>./uninstall.sh</code> removes it again.</p>
+
+<p class="small" style="margin-top:40px"><a href="https://github.com/whysush/halfgig-download/releases">All releases and checksums</a></p>
+</main>
+</body>
+</html>
