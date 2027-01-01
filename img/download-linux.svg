@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="250" height="60" viewBox="0 0 250 60" role="img" aria-label="Download for Linux">
-  <rect x="0.5" y="0.5" width="249" height="59" rx="6" fill="#161616" stroke="#5a5a5a"/>
-  <rect x="19" y="18" width="27" height="24" rx="3" fill="none" stroke="#ffffff" stroke-width="2"/><path d="M24 25l5 5-5 5M32 36h8" fill="none" stroke="#ffffff" stroke-width="2"/>
-  <text x="62" y="27" fill="#ffffff" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Download for Linux</text>
-  <text x="62" y="45" fill="#b0b0b0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12">64-bit, .tar.xz, 358 MB</text>
-</svg>
