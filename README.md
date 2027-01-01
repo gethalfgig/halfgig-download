@@ -9,8 +9,8 @@ See what is filling your disk, and free up space. Everything runs on your comput
 | **Full** | Original | [Download, 546 MB](https://github.com/gethalfgig/halfgig-download/releases/latest/download/Halfgig-Full-windows-x64.zip) | [Download, 535 MB](https://github.com/gethalfgig/halfgig-download/releases/latest/download/Halfgig-Full-linux-x86_64.tar.xz) |
 
 All three scan and clean the same way. The AI sorts unfamiliar folders and answers open questions.
-Lite did as well as Full on our 300 test questions, but may label folder names in scripts such as
-Hindi or Chinese less well.
+Lite did as well as Full on our 300 test questions, but may understand intent less well, and
+different languages may be a problem.
 
 **Windows:** unzip it anywhere and open `Halfgig.exe`. Keep any folders it came
 with next to it. The app isn't signed, so Windows may warn about an unknown publisher. This version
